@@ -1,0 +1,22 @@
+@import "tailwindcss";
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+html, body{
+  height: 100%;
+  width: 100%;
+  background-color: #f5f5f5;
+}
+
+input{
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  padding: 8px;
+  font-size: 16px;
+  outline: none;
+  
+}
